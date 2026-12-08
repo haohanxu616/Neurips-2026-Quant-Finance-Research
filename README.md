@@ -4,18 +4,23 @@ A collection of quantitative finance papers, industry sessions and competitions 
 
 **Contents:** 30 main conference papers · 37 workshop papers · 5 industry sessions · 1 competition · 4 related workshops
 
-| Site | Venue | Dates |
-|---|---|---|
-| Sydney | ICC Sydney | 6–12 December 2026 |
-| Atlanta | Georgia World Congress Center | 9–13 December 2026 |
-| Paris | Palais des Congrès de Paris | 9–13 December 2026 |
+## Papers by Venue
+
+| Site | Venue | Dates | Main conference | Workshops |
+|---|---|---|---|---|
+| Sydney | ICC Sydney | 6–12 December 2026 | [22 papers](venues/sydney/main-conference.md) | [22 papers](venues/sydney/workshops.md) |
+| Atlanta | Georgia World Congress Center | 9–13 December 2026 | [2 papers](venues/atlanta/main-conference.md) | [11 papers](venues/atlanta/workshops.md) |
+| Paris | Palais des Congrès de Paris | 9–13 December 2026 | [5 papers](venues/paris/main-conference.md) | [4 papers](venues/paris/workshops.md) |
+
+Paper 22, *How Much Must a Private Mempool Hide? Exact Leakage Thresholds for Sandwich Attacks*, is a main conference paper with no venue listed on the NeurIPS site yet. See its [summary](papers/main-conference.md#22-how-much-must-a-private-mempool-hide-exact-leakage-thresholds-for-sandwich-attacks).
 
 ## Repository Structure
 
 | Path | Description |
 |---|---|
-| [papers/main-conference.md](papers/main-conference.md) | Summaries of main conference papers |
-| [papers/workshops.md](papers/workshops.md) | Summaries of workshop papers |
+| [papers/main-conference.md](papers/main-conference.md) | Main conference papers by topic, with summaries |
+| [papers/workshops.md](papers/workshops.md) | Workshop papers by topic, with summaries |
+| [venues/](venues/) | Papers by venue (Sydney, Atlanta, Paris), split into main conference and workshops |
 | [events/industry-sessions.md](events/industry-sessions.md) | Expo talks and demonstrations |
 | [events/competition.md](events/competition.md) | Agenthon 2026 |
 | [events/related-workshops.md](events/related-workshops.md) | Workshops whose programs include finance papers |
