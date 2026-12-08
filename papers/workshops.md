@@ -2,7 +2,7 @@
 
 Times are local to the venue.
 
-### 18. A Non-Adversarial World Agent for Limit Order Book Simulation: Training a Conditional Limit Order Book Generator with Signature Kernel Scores
+### 31. A Non-Adversarial World Agent for Limit Order Book Simulation: Training a Conditional Limit Order Book Generator with Signature Kernel Scores
 
 - **Authors:** Veer Vij, Haohan Xu, Gary Kazantsev, Pawel Polak, Ajay Alva
 - **Track:** Workshop: AI for Stochastic Dynamics (poster)
@@ -12,7 +12,7 @@ Times are local to the venue.
 
 Trains a conditional limit order book generator against a fixed signature kernel score in place of an adversarial critic. One configuration works across all experiments, while the adversarial baseline needed a shorter window and three stabilization losses. It matches several order-flow, price, volume and tail statistics more closely and transfers to an unseen security. Spread and order-size dispersion remain open issues.
 
-### 19. StochLOB: Heavy-Tailed Score Matching for Robust Limit Order Book Trend Prediction
+### 32. StochLOB: Heavy-Tailed Score Matching for Robust Limit Order Book Trend Prediction
 
 - **Authors:** Arshia Abolghasemi, Seyed Reza Tavakoli, Parsa Naderi, Nazanin Mirzaei, Behrad Jahani, Saba Yousefzadeh, Tahereh Javaheri, Mohammad Hosein Rohban, Gholamali Aminian, Ali Habibnia
 - **Track:** Workshop: AI for Stochastic Dynamics (oral)
@@ -22,7 +22,7 @@ Trains a conditional limit order book generator against a fixed signature kernel
 
 Replaces Gaussian noise in score-matching training with jump-Lévy or clipped alpha-stable noise, to reflect heavy-tailed order flow. Inference stays deterministic. On held-out Coinbase data, it remains competitive in normal conditions and improves several tail-window diagnostics. Includes an exploratory A-share transfer study with transaction costs and trading rules.
 
-### 20. Alpha-R1: Alpha Screening with LLM Reasoning via Reinforcement Learning
+### 33. Alpha-R1: Alpha Screening with LLM Reasoning via Reinforcement Learning
 
 - **Authors:** Zuoyou Jiang, Li Zhao, Rui Sun, Ruohan Sun, Zhongjian Li, Jing Li, Daxin Jiang, Zuo Bai, Cheng Hua
 - **Track:** Workshop: SLM-Agents: SLMs for Agentic Systems (poster)
