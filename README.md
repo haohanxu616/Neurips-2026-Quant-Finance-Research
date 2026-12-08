@@ -2,7 +2,7 @@
 
 A collection of quantitative finance papers, industry sessions and competitions at NeurIPS 2026, with short English summaries, links, times and locations.
 
-**Contents:** 30 main conference papers · 3 workshop papers · 5 industry sessions · 1 competition · 4 related workshops
+**Contents:** 30 main conference papers · 37 workshop papers · 5 industry sessions · 1 competition · 4 related workshops
 
 | Site | Venue | Dates |
 |---|---|---|
@@ -76,11 +76,62 @@ A collection of quantitative finance papers, industry sessions and competitions 
 
 ## Workshop Papers
 
+### Order Books, Volatility and Market Dynamics
+
 | # | Paper | Time and location | Links |
 |---|---|---|---|
 | 31 | A Non-Adversarial World Agent for Limit Order Book Simulation: Training a Conditional Limit Order Book Generator with Signature Kernel Scores | Fri 11 Dec, 10:20–11:05 and 14:10–14:55 AEDT (two poster sessions; assignment not listed)<br>ICC Sydney, Room C3.2 | [OpenReview](https://openreview.net/forum?id=TgI15AUuo4) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137519) · [Workshop](https://eethanshi.github.io/stochastic-dynamics-2026/) |
 | 32 | StochLOB: Heavy-Tailed Score Matching for Robust Limit Order Book Trend Prediction | Fri 11 Dec, 11:40–12:00 AEDT<br>ICC Sydney, Room C3.2 | [arXiv](https://arxiv.org/abs/2610.21081) · [OpenReview](https://openreview.net/forum?id=V5TaLvZ5Nn) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137519) · [Workshop](https://eethanshi.github.io/stochastic-dynamics-2026/) · [Code](https://github.com/ArshiAbolghasemi/Penny) |
-| 33 | Alpha-R1: Alpha Screening with LLM Reasoning via Reinforcement Learning | Sun 13 Dec, 08:30–18:30 CET (full workshop)<br>Palais des Congrès de Paris, Room 352B; posters in Hall Neuilly | [arXiv](https://arxiv.org/abs/2512.23515) · [OpenReview](https://openreview.net/forum?id=lFmJjzXGz9) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137633) |
+| 33 | The Wrong Clock for Transaction Streams: Why Equal-Time Windows Fail as Trading Thins | Fri 11 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Room C4.5 | [OpenReview](https://openreview.net/forum?id=kfitgafGIs) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137514) |
+| 34 | Structured SDEs for Realized GARCH: Continuous-Time Volatility Modeling with Component-Level Analysis | Fri 11 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Room C3.2 | [arXiv](https://arxiv.org/abs/2610.17732) · [OpenReview](https://openreview.net/forum?id=Y5boQJ1kXy) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137519) · [Workshop](https://eethanshi.github.io/stochastic-dynamics-2026/) |
+| 35 | Do Scalar Features from News Embeddings Improve Weekly Stock Volatility Forecasts? | Fri 11 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Room C4.5 | [OpenReview](https://openreview.net/forum?id=nfgtvnMKLt) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137514) |
+| 36 | Same Models, Different Winners: How Evaluation Design Changes Model Selection in Financial Volatility Forecasting | Sat 12 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Rooms C2.2–C2.3 | [OpenReview](https://openreview.net/forum?id=4iWS0BK34e) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137525) · [Workshop](https://tai-eval.github.io) |
+| 37 | When the Label Measures the Estimator: Threshold Leakage in Estimate-Scaled Evaluation Labels | Sat 12 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Rooms C2.2–C2.3 | [OpenReview](https://openreview.net/forum?id=gJqq9RjLfv) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137525) · [Workshop](https://tai-eval.github.io) |
+| 38 | Forecasting Financial Spillover Under Endogenous Trading Halts | Fri 11 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Room C3.2 | [OpenReview](https://openreview.net/forum?id=RN5fWp123F) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137519) · [Workshop](https://eethanshi.github.io/stochastic-dynamics-2026/) |
+| 39 | RegimeWorld: A Calibrated Multiscale World Model for Long-Horizon Financial Market Simulation Under Distribution Shift | Mon 7 Dec, 10:00–16:45 AEDT (full event)<br>ICC Sydney, Rooms C2.2–C2.3 | [OpenReview](https://openreview.net/forum?id=CGE1dxQfIO) · [NeurIPS](https://neurips.cc/virtual/2026/affinity-event/137771) |
+| 40 | Towards Financial World Modeling: An Open Efficiency Question | Sun 13 Dec, 08:30–18:30 CET (full workshop)<br>Palais des Congrès de Paris, Room 252; posters in Hall Paris | [OpenReview](https://openreview.net/forum?id=1zswKubgPs) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137620) |
+| 41 | Pick, Don't Blend: Label-Free Selection of Models, Layers, and Seeds for Financial Asset Representations | Fri 11 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Room C4.5 | [OpenReview](https://openreview.net/forum?id=xxWxGY2k8Z) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137514) |
+| 42 | Mechanistic Interpretability of Financial Time-Series Transformers via Sparse Autoencoders | Sat 12 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Rooms C108–C109 | [OpenReview](https://openreview.net/forum?id=2rXQHReBlH) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137578) · [Workshop](https://interpretability4discovery.github.io/) |
+
+### Pricing, Hedging, Portfolios and Risk
+
+| # | Paper | Time and location | Links |
+|---|---|---|---|
+| 43 | When the Simulator Is Wrong, Do Better Derivatives Improve Decisions? | Sat 12 Dec, 08:30–18:30 CET (full workshop)<br>Palais des Congrès de Paris, Room 342A; posters in Hall Paris | [OpenReview](https://openreview.net/forum?id=BW6rgkHnna) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137629) · [Workshop](https://www.sim2science.com/) |
+| 44 | Adversarial Training for Deep Hedging in Nonstationary Markets | Sun 13 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Rooms C111–112 | [arXiv](https://arxiv.org/abs/2610.07162) · [OpenReview](https://openreview.net/forum?id=9DHaThtxOm) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137558) · [Workshop](https://mlxor-2026.github.io/) |
+| 45 | Initialization Locking in Neural Heston Calibration: A Validation Hierarchy for Learned Inverse Maps | Fri 11 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Room C3.2 | [OpenReview](https://openreview.net/forum?id=zLfRg9W3Ro) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137519) · [Workshop](https://eethanshi.github.io/stochastic-dynamics-2026/) |
+| 46 | Latent Neural Stochastic Volterra Equations via Markovian Memory Factors | Fri 11 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Room C3.2 | [OpenReview](https://openreview.net/forum?id=CxPMsxzlxy) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137519) · [Workshop](https://eethanshi.github.io/stochastic-dynamics-2026/) |
+| 47 | Directionally Correct Views in Portfolio Optimization | Sun 13 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Rooms C111–112 | [arXiv](https://arxiv.org/abs/2610.31074) · [OpenReview](https://openreview.net/forum?id=gsIFhPCqHn) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137558) · [Workshop](https://mlxor-2026.github.io/) |
+| 48 | Sparse Mean-Variance Portfolio Selection under Ellipsoidal Uncertainty | Sun 13 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Rooms C111–112 | [OpenReview](https://openreview.net/forum?id=dbI5AWD4vF) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137558) · [Workshop](https://mlxor-2026.github.io/) |
+| 49 | Scenario Augmentation for Rare Financial Events via Multimodal Latent Diffusion | Sun 13 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Rooms C111–112 | [arXiv](https://arxiv.org/abs/2611.07282) · [OpenReview](https://openreview.net/forum?id=AJ6vf2JJ1R) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137558) · [Workshop](https://mlxor-2026.github.io/) |
+| 50 | Validation-Selected Post-Hoc Calibration of Joint Crash Risk in Multi-Asset Scenario Generators | Sun 13 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Rooms C111–112 | [OpenReview](https://openreview.net/forum?id=zZoFPFMF99) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137558) · [Workshop](https://mlxor-2026.github.io/) |
+| 51 | SynQubi: An Agentic Framework for Trustworthy Quantum–Classical Financial Decision-Making with Generative Tail-Risk Scenarios | Sat 12 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Room C206 | [OpenReview](https://openreview.net/forum?id=Yly2NRfQYK) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137566) · [Workshop](https://satquml.github.io/) |
+
+### Alpha Research, Trading Agents and Evaluation
+
+| # | Paper | Time and location | Links |
+|---|---|---|---|
+| 52 | Alpha-R1: Alpha Screening with LLM Reasoning via Reinforcement Learning | Sun 13 Dec, 08:30–18:30 CET (full workshop)<br>Palais des Congrès de Paris, Room 352B; posters in Hall Neuilly | [arXiv](https://arxiv.org/abs/2512.23515) · [OpenReview](https://openreview.net/forum?id=lFmJjzXGz9) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137633) |
+| 53 | Do LLM Alpha-Mining Leaderboards Survive Search-Adjusted Sharpe Stress Tests? | Sun 13 Dec, 08:30–18:30 CET (full workshop)<br>Palais des Congrès de Paris, Room 342B; posters in Hall Passy | [OpenReview](https://openreview.net/forum?id=o6QzcmfNLP) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137613) |
+| 54 | QuantCortex: Auditing Financial ML Backtests with Evaluation Contracts and Executable Checks | Sat 12 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Rooms C2.2–C2.3 | [arXiv](https://arxiv.org/abs/2611.39297) · [OpenReview](https://openreview.net/forum?id=Yjm9wkbzMb) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137525) · [Workshop](https://tai-eval.github.io) |
+| 55 | RetailAgent: Structured Adverse Timing in Self-Conditioned Multimodal LLM Trading Agents | Sat 12 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Rooms C3.4–C3.5 | [arXiv](https://arxiv.org/abs/2608.28399) · [OpenReview](https://openreview.net/forum?id=JcjjZDwBUv) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137495) · [Workshop](https://iab-agents.github.io/) |
+| 56 | FORESIGHT-9: Prospective and Process-Aware Evaluation of Adaptive Trading Agents | Sun 13 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Rooms C208–C209 | [arXiv](https://arxiv.org/abs/2608.29372) · [OpenReview](https://openreview.net/forum?id=rFyBkU8cq6) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137581) · [Workshop](https://eval-interactive-agents-workshop.github.io/) |
+| 57 | Style Is Not Selection Skill: Style-Proof Evaluation of LLM Trading Agents | Sat 12 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Room C102 (Auditorium) | [OpenReview](https://openreview.net/forum?id=3KgEnh6SPK) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137561) · [Workshop](https://econml26-workshop.github.io/) |
+| 58 | Composition-Matched Randomization Inference for Auditing Generative-AI Decision Policies | Sun 13 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Rooms C111–112 | [OpenReview](https://openreview.net/forum?id=4tUrnNbOyu) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137558) · [Workshop](https://mlxor-2026.github.io/) |
+| 59 | Why Better Models Can Create Riskier Systems: Evidence from LLM Agents in Financial Markets | Sat 12 Dec, 08:00–17:00 EST (full workshop)<br>Georgia World Congress Center, Room C102 (Auditorium) | [arXiv](https://arxiv.org/abs/2609.04373) · [OpenReview](https://openreview.net/forum?id=Q24dkLEEpU) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137561) · [Workshop](https://econml26-workshop.github.io/) |
+| 60 | Do Reasoning-Quality Metrics Predict Better Decisions? Verifying Multi-Agent Debate Against External Market Outcomes | Sat 12 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Hall 5 | [OpenReview](https://openreview.net/forum?id=b93oMTsp8O) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137488) |
+| 61 | When Repair Breaks Correct Behavior: A Property-Based Audit of Agentic Trading-Code Repair | Sat 12 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Hall 5 | [OpenReview](https://openreview.net/forum?id=NqlNYNjirO) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137488) |
+| 62 | Decoding financial trading decisions in the wild with physiological foundation models and LLMs | Sat 12 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Hall 1 | [OpenReview](https://openreview.net/forum?id=ZFPDrhvG7B) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137530) · [Workshop](https://brainbodyfm-workshop.github.io) |
+| 63 | The Reliability Horizon: A Temporal Stress Test for Forecast Recalibration | Fri 11 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Room C4.5 | [OpenReview](https://openreview.net/forum?id=emVhXV7PHf) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137514) |
+
+### Financial Language Models and Verification
+
+| # | Paper | Time and location | Links |
+|---|---|---|---|
+| 64 | DatedGPT: Preventing Lookahead Bias in Large Language Models with Time-Aware Pretraining | Fri 11 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Room C4.5 | [arXiv](https://arxiv.org/abs/2603.11838) · [OpenReview](https://openreview.net/forum?id=VdEgoeQ82B) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137514) |
+| 65 | LLM-Generated Investment Research Memos Need Validation | Sat 12 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Rooms C2.2–C2.3 | [arXiv](https://arxiv.org/abs/2611.04375) · [OpenReview](https://openreview.net/forum?id=WfPKRs85I3) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137525) · [Workshop](https://tai-eval.github.io) |
+| 66 | FinVerify: A Verification Framework for Financial Agents | Sat 12 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Hall 5 | [arXiv](https://arxiv.org/abs/2611.20423) · [OpenReview](https://openreview.net/forum?id=tFW0SzT4nl) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137488) |
+| 67 | A Citation-Grounded Benchmark for Trustworthy Earnings Call Transcript Analysis with Large Language Models | Sat 12 Dec, 08:00–17:00 AEDT (full workshop)<br>ICC Sydney, Room C4.1 | [arXiv](https://arxiv.org/abs/2610.00969) · [OpenReview](https://openreview.net/forum?id=ubdNQHSlOb) · [NeurIPS](https://neurips.cc/virtual/2026/workshop/137524) · [Workshop](https://attrib-workshop.cc/) |
 
 ## Industry Sessions and Competition
 
@@ -104,4 +155,4 @@ A collection of quantitative finance papers, industry sessions and competitions 
 
 ## Sources
 
-The selection combines a [QuantML overview](https://mp.weixin.qq.com/s/xXlW3N7r0D-sMAGIFmztYg) (in Chinese, 7 December 2026) with a search of the titles and abstracts of all 9,275 accepted papers and the official schedules. Papers on consumer credit, banking services and fraud detection are not included. Summaries are based on the paper abstracts and official event pages. Details were checked against NeurIPS, OpenReview, arXiv and the event websites on 7 December 2026. Reported results are the authors' own.
+The selection combines a [QuantML overview](https://mp.weixin.qq.com/s/xXlW3N7r0D-sMAGIFmztYg) (in Chinese, 7 December 2026) with a search of the titles and abstracts of all 9,275 accepted papers, keyword searches of accepted workshop papers on OpenReview, and the official schedules. Papers on consumer credit, banking services and fraud detection are not included. Summaries are based on the paper abstracts and official event pages. Details were checked against NeurIPS, OpenReview, arXiv and the event websites on 7 December 2026. Reported results are the authors' own.
